@@ -1,0 +1,6 @@
+Tu agente de IA sabe muchísimo, pero no sabe cómo trabajas tú. Para eso están las skills.
+Una skill es como una receta que le dejas apuntada: cuando toque esta tarea, sigue estos pasos.
+Por dentro es solo una carpeta con un archivo SKILL punto md: nombre, descripción e instrucciones.
+El agente solo lee el nombre y la descripción. Cuando una skill encaja con lo que pides, abre sus instrucciones.
+Puede llevar también scripts o plantillas. Y es un estándar abierto: funciona en muchos agentes distintos.
+Escríbela una vez, úsala siempre. Guárdalo y sígueme para más tec sin lío.

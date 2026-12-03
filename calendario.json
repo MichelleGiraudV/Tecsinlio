@@ -455,6 +455,30 @@
       "archivo": "videos/r14-gemini-notebook.mp4",
       "caption": "Una IA que solo responde con TUS documentos 📓\n\nNotebookLM ahora se llama Gemini Notebook:\n📄 Subes PDFs, Docs, webs o YouTube\n🔎 Cada respuesta trae su cita\n🎧 Te hace un pódcast de tus apuntes\n\n💾 Guárdalo\n💬 ¿Para qué lo usarías: estudiar o trabajo?\n\n#tecsinlio #inteligenciaartificial #ia #notebooklm #gemini #google #productividad #aprendeaprogramar #tecnologia",
       "portada": "portadas/portada-r14.png"
+    },
+    {
+      "fecha": "2027-01-08",
+      "hora": "19:00",
+      "formato": "reel",
+      "estado": "pendiente",
+      "id": "r15",
+      "nombre": "Reel 15 · Cache en GitHub Actions",
+      "publicar": "auto",
+      "archivo": "videos/r15-cache-github-actions.mp4",
+      "caption": "Tu pipeline no tiene por qué descargarlo todo cada vez ⚡\n\nLa caché en GitHub Actions es tu despensa:\n🏷️ La etiqueta sale de package-lock.json\n✅ Si no cambia → usa la caché\n⚙️ En Node: cache: 'npm' en setup-node\n\n💾 Guárdalo\n💬 ¿Cuánto tarda tu pipeline ahora mismo?\n\n#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #githubactions #cicd #devops #nodejs",
+      "portada": "portadas/portada-r15.png"
+    },
+    {
+      "fecha": "2027-01-12",
+      "hora": "19:00",
+      "formato": "reel",
+      "estado": "pendiente",
+      "id": "r16",
+      "nombre": "Reel 16 · ¿Qué son las AI Skills?",
+      "publicar": "auto",
+      "archivo": "videos/r16-ai-skills.mp4",
+      "caption": "Enséñale a tu IA cómo trabajas TÚ 📋\n\nUna skill es una receta para tu agente:\n📁 Una carpeta con un SKILL.md\n🔎 Solo la abre cuando toca\n🌍 Estándar abierto, sirve en muchos agentes\n\n💾 Guárdalo\n💬 ¿Qué tarea le enseñarías primero?\n\n#tecsinlio #inteligenciaartificial #ia #aiagents #agentskills #programacion #productividad #aprendeaprogramar #tecnologia",
+      "portada": "portadas/portada-r16.png"
     }
   ],
   "publicacion_automatica": "Las piezas con estado 'pendiente' se publican solas a su hora (11:00, 14:00 o 19:00) vía Windsor, leyendo este archivo desde GitHub. Solo se publica lo que esté subido con git push. Las historias se publican a mano (el quiz no se puede añadir automáticamente)."

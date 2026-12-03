@@ -1,0 +1,6 @@
+Cada vez que haces push, tu pipeline vuelve a descargar todas las dependencias desde cero. ¿No hay una forma más rápida?
+Sí: la caché. Es como la despensa: si ya compraste los ingredientes, no vuelves al súper.
+GitHub guarda las dependencias con una etiqueta, que sale de tu archivo package-lock punto json.
+Si ese archivo no ha cambiado, las saca de la caché en vez de bajarlas de internet. Si cambia, crea una caché nueva.
+Con Node es muy fácil: en el paso setup-node añades cache, dos puntos, npm. Y listo.
+No repitas el trabajo: guárdalo para la próxima vez. Guárdalo y sígueme para más tec sin lío.

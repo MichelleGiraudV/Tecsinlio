@@ -15,10 +15,10 @@
 - Multi-stage builds (hecho: c09)
 - git stash (hecho: e07)
 - Secrets en GitHub Actions (hecho: s04)
-- Cache en GitHub Actions
-- Qué es una API REST
-- Qué es serverless
-- AI Skills: enseñar capacidades concretas a agentes de IA.
+- Cache en GitHub Actions (hecho: r15)
+- Qué es una API REST (hecho: r12)
+- Qué es serverless (hecho: r11)
+- AI Skills: enseñar capacidades concretas a agentes de IA. (hecho: r16)
 - Como sabes que Modelo de Claude usar?
 - Como saber que Modelo de ChatGPT usar?
 - Que es GCP y para que sirve?
@@ -26,7 +26,7 @@
 - Github vs Gitlab
 - Github vs Git
 - Que es una rama en Git
-- Qué es PR
+- Qué es PR (hecho: r08)
 - Gitflow
 - Explica como hacer una AI Skills
 
