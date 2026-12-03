@@ -1,0 +1,29 @@
+{
+  "id": "s06",
+  "name": "Quiz: ¿docker logs o docker exec?",
+  "format": "story",
+  "tag": "QUIZ",
+  "week": 14,
+  "status": "pendiente",
+  "notes": "Revisado: `docker logs <contenedor>` muestra stdout/stderr del contenedor y funciona aunque esté parado. `docker exec` exige un contenedor en marcha y un comando (p. ej. `docker exec -it mi-app sh`), así que con un contenedor que se cae no sirve. Pregunta ≤90 caracteres. Enlaza con C02 (comandos de Docker) y S03 (puertos).",
+  "caption": "(Historia) Añade el sticker de quiz encima de las opciones. Respuesta: docker logs mi-app. Muestra lo que la app escribió por pantalla, incluso si el contenedor ya se paró. `docker exec` sirve para ejecutar un comando DENTRO de un contenedor que está en marcha (p. ej. `docker exec -it mi-app sh`).",
+  "story_sticker": {
+    "type": "quiz",
+    "question": "¿Cómo ves los errores del contenedor?",
+    "options": [
+      "docker logs mi-app",
+      "docker exec mi-app"
+    ],
+    "correct": "docker logs mi-app"
+  },
+  "slides": [
+    {
+      "type": "quiz",
+      "question": "Tu contenedor se para nada más arrancar. ¿Cómo ves sus errores?",
+      "options": [
+        "docker logs mi-app",
+        "docker exec mi-app"
+      ]
+    }
+  ]
+}

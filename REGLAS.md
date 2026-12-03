@@ -20,7 +20,7 @@ Público: gente que empieza a programar o devs junior. Tono cercano, frases cort
 - Pregunta a la audiencia → "story" con slide "quiz" (+ story_sticker)
 
 ## Cupo semanal
-1 carrusel + 1 estático + 1 historia.
+2 carruseles + 2 estáticos + 1 historia (5 piezas, desde 3 dic 2026). Los 2 reels de la semana (martes y viernes) los hace Claude a petición en el chat.
 
 ## Formato del JSON (content/<id>.json)
 id: c01, c02… (carrusel) · e01… (estático) · s01… (historia). Usa el siguiente número libre.
@@ -46,7 +46,7 @@ En los textos, `backticks` = código resaltado en cian.
 Si algo queda dudoso, escríbelo en "notes" empezando por "⚠️".
 
 ## Calendario
-- calendario.json es la fuente de verdad. Ritmo: martes 19:00 reel, jueves 14:00 carrusel, sábado 11:00 estático o historia.
+- calendario.json es la fuente de verdad. Ritmo DIARIO (desde 4 dic 2026), una pieza al día: lunes 11:00 estático · martes 19:00 reel · miércoles 14:00 carrusel · jueves 11:00 estático · viernes 19:00 reel · sábado 11:00 historia · domingo 14:00 carrusel. Si falta pieza de un formato, ese día se rellena con otra.
 - Las piezas nuevas se añaden en el siguiente hueco libre de su formato, después de la última fecha.
 - Los huecos "por producir" son reels que Miguel debe grabar: escribe su guion en guiones/<fecha>-<tema>.md (6 escenas: título, visual, voz).
 

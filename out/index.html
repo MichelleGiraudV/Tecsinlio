@@ -12,7 +12,7 @@ button{background:#45dbe4;color:#0a111f;border:0;border-radius:8px;padding:8px 1
 summary{cursor:pointer;margin:8px 0} .note{color:#9fb0c8;font-size:13px}
 </style></head><body>
 <h1>Tec Sin Lío · Contenido para revisar</h1>
-<p class="sub">23 piezas · generado 23/11/2026, 10:07:36</p>
+<p class="sub">26 piezas · generado 30/11/2026, 10:43:44</p>
 
   <article>
     <header><b>C01</b> · carousel · MAPA · semana 1<h2>Mapa: de tu código a producción</h2></header>
@@ -191,6 +191,25 @@ Y no compiten: un servidor MCP suele usar APIs por dentro.
     <p class="note">Nota: Revisado: MCP = Model Context Protocol, estándar abierto (publicado por Anthropic en nov. 2024) para conectar apps de IA (clientes) con herramientas y datos a través de servidores MCP. `curl https://api.github.com/users/octocat` es la API pública de GitHub y responde sin token. `claude mcp add &lt;nombre&gt; -- &lt;comando&gt;` es la sintaxis de Claude Code para añadir un servidor por stdio; @modelcontextprotocol/server-filesystem es el servidor oficial de archivos y recibe como argumento la carpeta permitida (requiere Node/npx y Claude Code instalados; lo dice el texto). Títulos ≤40 y textos ≤90 caracteres. Enlaza con el reel '¿Qué es una API REST?' (12 ene) y prepara E08 (API vs SDK).</p>
   </article>
   <article>
+    <header><b>C11</b> · carousel · BACKEND · semana 12<h2>WebSockets vs HTTP</h2></header>
+    <div class="strip"><img loading="lazy" src="c11/01.png" class="carousel"><img loading="lazy" src="c11/02.png" class="carousel"><img loading="lazy" src="c11/03.png" class="carousel"><img loading="lazy" src="c11/04.png" class="carousel"><img loading="lazy" src="c11/05.png" class="carousel"><img loading="lazy" src="c11/06.png" class="carousel"><img loading="lazy" src="c11/07.png" class="carousel"><img loading="lazy" src="c11/08.png" class="carousel"></div>
+    <details open><summary>Caption</summary><pre>¿Cómo llegan los mensajes de un chat al instante? 📞
+
+Con HTTP tú preguntas y el servidor responde: como mandar cartas.
+Con WebSocket abres una llamada y los dos hablan cuando quieran.
+
+Ideal para chats, juegos online y datos en directo.
+
+💾 Guárdalo
+💬 ¿Dónde usarías un WebSocket?
+
+#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #websockets #http #backend #desarrolloweb
+</pre>
+      <button onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent);this.textContent='Copiado ✔'">Copiar caption</button></details>
+    
+    <p class="note">Nota: ⚠️ No pude comprobar en vivo wss://echo.websocket.org (servidor eco público de terceros; la red de la nube no lo alcanza): pruébalo con `npx wscat -c wss://echo.websocket.org` antes de publicar. Revisado: HTTP = petición/respuesta, el servidor no inicia mensajes. WebSocket (RFC 6455) abre con un handshake HTTP (cabecera Upgrade) y el servidor responde `101 Switching Protocols`; luego la conexión es bidireccional y persistente. `npx wscat -c &lt;url&gt;` es la sintaxis real de wscat (paquete npm wscat; -c = connect); wss://echo.websocket.org es un servidor eco público (de terceros: si algún día cae, el comando sigue siendo correcto). Títulos ≤40 y textos ≤90 caracteres. Enlaza con R12 (API REST) y C10 (MCP vs API). Idea de prioridad 1 de topics.md. Slide 06: clave 'WS' (con 'WebSocket' se montaba sobre el texto).</p>
+  </article>
+  <article>
     <header><b>E01</b> · static · DOCKER · semana 1<h2>En mi máquina funciona</h2></header>
     <div class="strip"><img loading="lazy" src="e01/01.png" class="static"></div>
     <details open><summary>Caption</summary><pre>La frase más famosa del desarrollo 😅
@@ -321,6 +340,23 @@ Ejemplo: Octokit es el SDK de GitHub para JavaScript (npm install octokit).
     <p class="note">Nota: Revisado: `curl https://api.github.com/users/octocat` funciona sin token. Octokit es el SDK oficial de GitHub para JavaScript (paquete npm `octokit`); `octokit.rest.users.getByUsername({ username })` es un método real que llama a ese mismo endpoint (requiere crear antes `const octokit = new Octokit()`, se explica en el caption). Definición ≤90 caracteres. Enlaza con C10 (MCP vs API).</p>
   </article>
   <article>
+    <header><b>E09</b> · static · CI/CD · semana 13<h2>Meme: en staging funcionaba</h2></header>
+    <div class="strip"><img loading="lazy" src="e09/01.png" class="static"></div>
+    <details open><summary>Caption</summary><pre>"Pero en staging funcionaba…" 🙃
+
+Staging es el ensayo general antes de producción. Si no se parecen (otra versión, otras variables, otros datos), el ensayo no sirve.
+
+Truco: despliega la MISMA imagen Docker en los dos y cambia solo la configuración.
+
+💬 ¿Te ha pasado?
+
+#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #humorprogramador #cicd #devops #staging
+</pre>
+      <button onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent);this.textContent='Copiado ✔'">Copiar caption</button></details>
+    
+    <p class="note">Nota: Revisado: staging = entorno de pruebas lo más parecido a producción. El consejo (misma imagen Docker, distinta config por variables de entorno/.env) es práctica estándar y enlaza con C08 (.env), S05 (:latest) y E04 (Pipeline). Textos ≤90 caracteres. Idea de la sección Humor de topics.md.</p>
+  </article>
+  <article>
     <header><b>S01</b> · story · QUIZ · semana 2<h2>Quiz: ¿FROM o CMD?</h2></header>
     <div class="strip"><img loading="lazy" src="s01/01.png" class="story"></div>
     <details open><summary>Caption</summary><pre>(Historia) Añade el sticker de quiz encima de las opciones.
@@ -364,5 +400,14 @@ Ejemplo: Octokit es el SDK de GitHub para JavaScript (npm install octokit).
       <button onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent);this.textContent='Copiado ✔'">Copiar caption</button></details>
     <p class="note">Sticker: {"type":"quiz","question":"¿Qué etiqueta usas en producción?","options":["mi-app:latest","mi-app:1.4.2"],"correct":"mi-app:1.4.2"}</p>
     <p class="note">Nota: Revisado: si no pones etiqueta, Docker usa `latest` por defecto; no significa 'la más nueva' y puede apuntar a otra imagen tras cada push, así que no sabes qué versión corre ni puedes volver atrás con seguridad. Por eso en producción se usa una versión fija (p. ej. `mi-app:1.4.2`). Pregunta ≤90 caracteres. Enlaza con E02 (Registry) y C09 (multi-stage).</p>
+  </article>
+  <article>
+    <header><b>S06</b> · story · QUIZ · semana 14<h2>Quiz: ¿docker logs o docker exec?</h2></header>
+    <div class="strip"><img loading="lazy" src="s06/01.png" class="story"></div>
+    <details open><summary>Caption</summary><pre>(Historia) Añade el sticker de quiz encima de las opciones. Respuesta: docker logs mi-app. Muestra lo que la app escribió por pantalla, incluso si el contenedor ya se paró. `docker exec` sirve para ejecutar un comando DENTRO de un contenedor que está en marcha (p. ej. `docker exec -it mi-app sh`).
+</pre>
+      <button onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent);this.textContent='Copiado ✔'">Copiar caption</button></details>
+    <p class="note">Sticker: {"type":"quiz","question":"¿Cómo ves los errores del contenedor?","options":["docker logs mi-app","docker exec mi-app"],"correct":"docker logs mi-app"}</p>
+    <p class="note">Nota: Revisado: `docker logs &lt;contenedor&gt;` muestra stdout/stderr del contenedor y funciona aunque esté parado. `docker exec` exige un contenedor en marcha y un comando (p. ej. `docker exec -it mi-app sh`), así que con un contenedor que se cae no sirve. Pregunta ≤90 caracteres. Enlaza con C02 (comandos de Docker) y S03 (puertos).</p>
   </article>
 </body></html>

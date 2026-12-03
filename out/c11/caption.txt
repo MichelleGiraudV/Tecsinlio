@@ -1,0 +1,11 @@
+¿Cómo llegan los mensajes de un chat al instante? 📞
+
+Con HTTP tú preguntas y el servidor responde: como mandar cartas.
+Con WebSocket abres una llamada y los dos hablan cuando quieran.
+
+Ideal para chats, juegos online y datos en directo.
+
+💾 Guárdalo
+💬 ¿Dónde usarías un WebSocket?
+
+#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #websockets #http #backend #desarrolloweb

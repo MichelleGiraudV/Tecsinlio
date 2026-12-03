@@ -4,7 +4,7 @@
 - npm run build vs npm run dev — reel — "dev = cocina de prueba, build = plato empaquetado para servir" (hecho: r05)
 - MCP vs API — carrusel — "API = un enchufe; MCP = un enchufe universal para que la IA use herramientas" (hecho: c10)
 - Kubernetes (muy for dummies) — reel — "Docker = un contenedor; Kubernetes = el capitán del puerto que los organiza"
-- WebSockets — carrusel — "HTTP = mandar cartas; WebSocket = llamada telefónica abierta"
+- WebSockets — carrusel — "HTTP = mandar cartas; WebSocket = llamada telefónica abierta" (hecho: c11)
 - API vs SDK — estático — "API = el menú; SDK = el kit con utensilios para pedir más fácil" (hecho: e08)
 - NotebookLM — reel — "tu cuaderno con IA que solo responde con TUS documentos"
 
@@ -19,10 +19,16 @@
 - Qué es una API REST
 - Qué es serverless
 - AI Skills: enseñar capacidades concretas a agentes de IA.
+- Como sabes que Modelo de Claude usar?
+- Como saber que Modelo de ChatGPT usar?
+- Que es GCP y para que sirve?
 - Qué es Github 
 - Github vs Gitlab
+- Github vs Git
+- Que es una rama en Git
 - Qué es PR
 - Gitflow
+- Explica como hacer una AI Skills
 
 ## AI y desarollo moderno 
 - MCP (Model Context Protocol).
@@ -44,7 +50,7 @@
 - Que es Docker?
 - Docker vs máquina virtual: en qué se diferencian
 - Por qué no usar la etiqueta :latest en producción (hecho: s05)
-- docker logs y docker exec: cómo mirar dentro de un contenedor
+- docker logs y docker exec: cómo mirar dentro de un contenedor (hecho: s06)
 - Healthchecks: cómo sabe Docker que tu app está viva
 - Docker volumes: dónde se guardan realmente los datos.
 - Docker networks: cómo se comunican los contenedores.
@@ -99,7 +105,7 @@
 ## Backend and API
 - Backend y APIs
 - REST vs GraphQL.
-- WebSockets vs HTTP.
+- WebSockets vs HTTP. (hecho: c11)
 - Qué es un webhook.
 - Rate limiting: limitar peticiones a una API.
 - API Gateway: para qué sirve.
@@ -158,5 +164,5 @@
 - Qué es Zero Trust.
 
 ## Humor
-- Meme: "en staging funcionaba"
+- Meme: "en staging funcionaba" (hecho: e09)
 - Meme: tu primer conflicto de merge

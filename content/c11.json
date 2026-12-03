@@ -1,0 +1,102 @@
+{
+  "id": "c11",
+  "name": "WebSockets vs HTTP",
+  "format": "carousel",
+  "tag": "BACKEND",
+  "week": 12,
+  "status": "pendiente",
+  "notes": "⚠️ No pude comprobar en vivo wss://echo.websocket.org (servidor eco público de terceros; la red de la nube no lo alcanza): pruébalo con `npx wscat -c wss://echo.websocket.org` antes de publicar. Revisado: HTTP = petición/respuesta, el servidor no inicia mensajes. WebSocket (RFC 6455) abre con un handshake HTTP (cabecera Upgrade) y el servidor responde `101 Switching Protocols`; luego la conexión es bidireccional y persistente. `npx wscat -c <url>` es la sintaxis real de wscat (paquete npm wscat; -c = connect); wss://echo.websocket.org es un servidor eco público (de terceros: si algún día cae, el comando sigue siendo correcto). Títulos ≤40 y textos ≤90 caracteres. Enlaza con R12 (API REST) y C10 (MCP vs API). Idea de prioridad 1 de topics.md. Slide 06: clave 'WS' (con 'WebSocket' se montaba sobre el texto).",
+  "caption": "¿Cómo llegan los mensajes de un chat al instante? 📞\n\nCon HTTP tú preguntas y el servidor responde: como mandar cartas.\nCon WebSocket abres una llamada y los dos hablan cuando quieran.\n\nIdeal para chats, juegos online y datos en directo.\n\n💾 Guárdalo\n💬 ¿Dónde usarías un WebSocket?",
+  "hashtags": [
+    "#tecsinlio",
+    "#programacion",
+    "#aprendeaprogramar",
+    "#ingenieriadesoftware",
+    "#tecnologia",
+    "#websockets",
+    "#http",
+    "#backend",
+    "#desarrolloweb"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "HTTP vs WebSocket",
+      "title": "WebSockets sin lío",
+      "box": "✉️ vs 📞",
+      "text": "Cartas o llamada: dos formas de hablar con el servidor."
+    },
+    {
+      "type": "point",
+      "kicker": "01 / HTTP",
+      "title": "HTTP: mandar cartas",
+      "box": "pides → te responden → fin",
+      "text": "Cada pregunta es una carta nueva. Si no preguntas, el servidor no te escribe."
+    },
+    {
+      "type": "point",
+      "kicker": "02 / El problema",
+      "title": "¿Hay mensajes nuevos?",
+      "box": "¿Ya? ¿Ya? ¿Y ahora?",
+      "text": "En un chat, preguntar cada segundo gasta red y aun así llega tarde."
+    },
+    {
+      "type": "point",
+      "kicker": "03 / WebSocket",
+      "title": "WebSocket: llamada abierta",
+      "box": "📞 una conexión que no se cuelga",
+      "text": "Se abre una vez y los dos pueden hablar cuando quieran."
+    },
+    {
+      "type": "flow",
+      "kicker": "04 / Cómo funciona",
+      "title": "Así se abre la llamada",
+      "steps": [
+        {
+          "k": "Handshake",
+          "v": "empieza como HTTP y pide cambiar"
+        },
+        {
+          "k": "Respuesta 101",
+          "v": "el servidor dice: vale, cambiamos"
+        },
+        {
+          "k": "Canal abierto",
+          "v": "mensajes en los dos sentidos"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "kicker": "05 / Cuándo usarlo",
+      "title": "¿Cuál elijo?",
+      "items": [
+        {
+          "k": "WS",
+          "v": "WebSocket: chats, juegos, precios en directo"
+        },
+        {
+          "k": "HTTP",
+          "v": "cargar una web, un formulario, una API REST"
+        },
+        {
+          "k": "Ojo",
+          "v": "cada conexión abierta ocupa al servidor"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "kicker": "06 / Pruébalo",
+      "title": "Habla con un servidor eco",
+      "code": "npx wscat -c \\\n  wss://echo.websocket.org",
+      "text": "Escribe algo y te lo devuelve al instante. Solo necesitas Node."
+    },
+    {
+      "type": "close",
+      "title": "Una llamada abierta.",
+      "text": "WebSockets vs HTTP, sin lío.",
+      "cta": "Guárdalo y comenta dónde lo usarías"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "quiz",
+  "question": "¿Cómo ves los errores del contenedor?",
+  "options": [
+    "docker logs mi-app",
+    "docker exec mi-app"
+  ],
+  "correct": "docker logs mi-app"
+}

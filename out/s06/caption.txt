@@ -1,0 +1,1 @@
+(Historia) Añade el sticker de quiz encima de las opciones. Respuesta: docker logs mi-app. Muestra lo que la app escribió por pantalla, incluso si el contenedor ya se paró. `docker exec` sirve para ejecutar un comando DENTRO de un contenedor que está en marcha (p. ej. `docker exec -it mi-app sh`).
