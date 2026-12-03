@@ -9,5 +9,6 @@ steps → los pasos, en orden
 Cuándo. Qué. Dónde.
 
 💾 Guárdalo para tu próximo pipeline
+📤 Mándaselo a ese compi que todavía despliega a mano
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #githubactions #cicd #devops #yaml
+#tecsinlio #githubactions #cicd #devops #yaml

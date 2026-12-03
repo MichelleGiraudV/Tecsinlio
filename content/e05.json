@@ -4,16 +4,13 @@
   "format": "static",
   "tag": "GLOSARIO",
   "week": 7,
-  "caption": "Glosario Tec Sin Lío: Runner 🏃\n\nLa máquina que ejecuta tu pipeline. Se crea, trabaja y desaparece.\n\n💾 Guárdalo",
+  "caption": "Glosario Tec Sin Lío: Runner 🏃\n\nLa máquina que ejecuta tu pipeline. Se crea, trabaja y desaparece.\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que todavía despliega a mano",
   "hashtags": [
     "#tecsinlio",
-    "#programacion",
-    "#aprendeaprogramar",
-    "#ingenieriadesoftware",
-    "#tecnologia",
     "#githubactions",
     "#cicd",
-    "#devops"
+    "#devops",
+    "#aprendeaprogramar"
   ],
   "slides": [
     {

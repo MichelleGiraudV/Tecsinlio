@@ -5,6 +5,7 @@ Las variables de entorno sacan la configuración y los secretos fuera del códig
 Regla de oro: el .env nunca se sube a Git.
 
 💾 Guárdalo
+📤 Mándaselo a ese compi que aún se pelea con Docker
 💬 ¿Alguna vez subiste una clave por error?
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #docker #variablesdeentorno #devops #seguridad
+#tecsinlio #docker #variablesdeentorno #devops #seguridad

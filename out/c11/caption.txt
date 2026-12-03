@@ -6,6 +6,7 @@ Con WebSocket abres una llamada y los dos hablan cuando quieran.
 Ideal para chats, juegos online y datos en directo.
 
 💾 Guárdalo
+📤 Mándaselo a ese compi que está empezando en backend
 💬 ¿Dónde usarías un WebSocket?
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #websockets #http #backend #desarrolloweb
+#tecsinlio #websockets #http #backend #aprendeaprogramar

@@ -4,4 +4,4 @@ Docker empaqueta tu app con todo lo que necesita, así funciona igual en cualqui
 
 🏷️ Etiqueta a quien la dice siempre
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #docker #humorprogramador #devops
+#tecsinlio #docker #humorprogramador #devops #aprendeaprogramar

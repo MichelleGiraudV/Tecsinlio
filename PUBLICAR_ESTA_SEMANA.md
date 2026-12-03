@@ -34,7 +34,7 @@ Docker empaqueta tu app con todo lo que necesita, así funciona igual en cualqui
 
 🏷️ Etiqueta a quien la dice siempre
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #docker #humorprogramador #devops
+#tecsinlio #docker #humorprogramador #devops #aprendeaprogramar
 ```
 
 ## 🎬 Viernes 4/12 · 19:00 — Reel 07 · Commit, rama y merge
@@ -53,9 +53,10 @@ Rama = camino paralelo para probar sin miedo.
 Merge = juntar tu rama con la principal.
 
 💾 Guárdalo
+📤 Mándaselo a ese compi que aún le tiene miedo a Git
 💬 ¿Cuál te costó más entender?
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #git #github #controldeversiones #desarrolloweb
+#tecsinlio #git #github #controldeversiones #aprendeaprogramar
 ```
 
 ## 🖼️ Domingo 6/12 · 14:00 — Carrusel C04 · Git en 7 comandos
@@ -71,9 +72,10 @@ Git básico en 7 comandos 🌿
 Con esto sobrevives el 90 % de los días.
 
 💾 Guárdalo
+📤 Mándaselo a ese compi que aún le tiene miedo a Git
 💬 ¿Cuál te faltaría?
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #git #github #controldeversiones
+#tecsinlio #git #github #controldeversiones #aprendeaprogramar
 ```
 
 ## 🎬 Martes 8/12 · 19:00 — Reel 08 · Pull request
@@ -91,9 +93,10 @@ Un pull request es entregar tu trabajo para que lo revisen antes de publicarlo.
 Subes tu rama → abres el PR → revisan y pasan los tests → merge.
 
 💾 Guárdalo
+📤 Mándaselo a ese compi que aún le tiene miedo a Git
 💬 ¿Cuántos approves pide tu equipo?
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #git #github #pullrequest #codereview
+#tecsinlio #git #github #pullrequest #codereview
 ```
 
 ## 🖼️ Miércoles 9/12 · 14:00 — Carrusel C05 · Checklist de una buena PR
@@ -109,8 +112,9 @@ Tu Pull Request, lista para aprobar ✅
 5 cosas que hacen que te la revisen rápido.
 
 💾 Guárdalo antes de tu próxima PR
+📤 Mándaselo a ese compi que aún le tiene miedo a Git
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #git #github #pullrequest #codereview
+#tecsinlio #git #github #pullrequest #codereview
 ```
 
 ## ⭕ Sábado 5/12 · 11:00 — Historia S02 · Quiz: ¿merge o rebase?

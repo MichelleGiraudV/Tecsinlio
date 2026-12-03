@@ -4,6 +4,7 @@ Staging es el ensayo general antes de producción. Si no se parecen (otra versi�
 
 Truco: despliega la MISMA imagen Docker en los dos y cambia solo la configuración.
 
+📤 Mándaselo a quien siempre dice «en staging funcionaba»
 💬 ¿Te ha pasado?
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #humorprogramador #cicd #devops #staging
+#tecsinlio #humorprogramador #cicd #devops #staging

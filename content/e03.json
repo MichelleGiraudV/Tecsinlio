@@ -4,16 +4,13 @@
   "format": "static",
   "tag": "GIT",
   "week": 4,
-  "caption": "Regla número 1 del viernes 🙃\n\n--force reescribe la historia remota. Si alguien ya tenía esos commits, se lía.\n\nSi de verdad lo necesitas: --force-with-lease.",
+  "caption": "Regla número 1 del viernes 🙃\n\n--force reescribe la historia remota. Si alguien ya tenía esos commits, se lía.\n\nSi de verdad lo necesitas: --force-with-lease.\n\n📤 Mándaselo a ese compi que hace push --force los viernes 😅",
   "hashtags": [
     "#tecsinlio",
-    "#programacion",
-    "#aprendeaprogramar",
-    "#ingenieriadesoftware",
-    "#tecnologia",
     "#git",
     "#humorprogramador",
-    "#github"
+    "#github",
+    "#aprendeaprogramar"
   ],
   "slides": [
     {

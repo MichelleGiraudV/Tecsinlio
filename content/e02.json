@@ -4,16 +4,13 @@
   "format": "static",
   "tag": "GLOSARIO",
   "week": 3,
-  "caption": "Glosario Tec Sin Lío: Registry 📦\n\nEs donde se guardan tus imágenes de Docker para usarlas desde cualquier sitio.\n\n💾 Guárdalo",
+  "caption": "Glosario Tec Sin Lío: Registry 📦\n\nEs donde se guardan tus imágenes de Docker para usarlas desde cualquier sitio.\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que aún se pelea con Docker",
   "hashtags": [
     "#tecsinlio",
-    "#programacion",
-    "#aprendeaprogramar",
-    "#ingenieriadesoftware",
-    "#tecnologia",
     "#docker",
     "#artifactregistry",
-    "#devops"
+    "#devops",
+    "#aprendeaprogramar"
   ],
   "slides": [
     {

@@ -5,6 +5,7 @@ Un cajón donde guardas tus cambios a medio hacer para cambiar de rama sin perde
 Ojo: los archivos nuevos solo se guardan con `git stash -u`.
 
 💾 Guárdalo
+📤 Mándaselo a ese compi que aún le tiene miedo a Git
 💬 ¿Lo has usado alguna vez?
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #git #github #controldeversiones #devops
+#tecsinlio #git #github #controldeversiones #devops

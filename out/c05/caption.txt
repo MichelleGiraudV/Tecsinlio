@@ -3,5 +3,6 @@ Tu Pull Request, lista para aprobar ✅
 5 cosas que hacen que te la revisen rápido.
 
 💾 Guárdalo antes de tu próxima PR
+📤 Mándaselo a ese compi que aún le tiene miedo a Git
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #git #github #pullrequest #codereview
+#tecsinlio #git #github #pullrequest #codereview

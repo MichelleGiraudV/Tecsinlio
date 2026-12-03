@@ -5,6 +5,7 @@ Una API es el enchufe de UN servicio. MCP es un enchufe universal para que la IA
 Y no compiten: un servidor MCP suele usar APIs por dentro.
 
 💾 Guárdalo
+📤 Mándaselo a ese compi que usa IA para todo
 💬 ¿Qué herramienta conectarías a tu IA?
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #mcp #api #inteligenciaartificial #ia
+#tecsinlio #mcp #api #inteligenciaartificial #ia

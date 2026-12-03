@@ -3,5 +3,6 @@ Glosario Tec Sin Lío: Runner 🏃
 La máquina que ejecuta tu pipeline. Se crea, trabaja y desaparece.
 
 💾 Guárdalo
+📤 Mándaselo a ese compi que todavía despliega a mano
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #githubactions #cicd #devops
+#tecsinlio #githubactions #cicd #devops #aprendeaprogramar

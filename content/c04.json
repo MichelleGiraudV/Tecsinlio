@@ -4,16 +4,13 @@
   "format": "carousel",
   "tag": "GIT",
   "week": 4,
-  "caption": "Git básico en 7 comandos 🌿\n\nCon esto sobrevives el 90 % de los días.\n\n💾 Guárdalo\n💬 ¿Cuál te faltaría?",
+  "caption": "Git básico en 7 comandos 🌿\n\nCon esto sobrevives el 90 % de los días.\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que aún le tiene miedo a Git\n💬 ¿Cuál te faltaría?",
   "hashtags": [
     "#tecsinlio",
-    "#programacion",
-    "#aprendeaprogramar",
-    "#ingenieriadesoftware",
-    "#tecnologia",
     "#git",
     "#github",
-    "#controldeversiones"
+    "#controldeversiones",
+    "#aprendeaprogramar"
   ],
   "slides": [
     {

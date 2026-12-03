@@ -6,6 +6,7 @@ El SDK es un kit con utensilios (funciones ya hechas) para pedir más fácil des
 Ejemplo: Octokit es el SDK de GitHub para JavaScript (npm install octokit).
 
 💾 Guárdalo
+📤 Mándaselo a ese compi que está empezando en backend
 💬 ¿Qué SDK usas más?
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #api #sdk #javascript #github
+#tecsinlio #api #sdk #javascript #github

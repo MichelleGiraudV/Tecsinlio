@@ -5,6 +5,7 @@ Con un multi-stage build construyes tu app en una etapa y te quedas solo con el 
 Menos peso, menos riesgos y deploys más rápidos.
 
 💾 Guárdalo para tu próximo Dockerfile
+📤 Mándaselo a ese compi que aún se pelea con Docker
 💬 ¿Cuánto pesa tu imagen ahora?
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #docker #dockerfile #devops #contenedores
+#tecsinlio #docker #dockerfile #devops #contenedores

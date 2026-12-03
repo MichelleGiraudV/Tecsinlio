@@ -3,5 +3,6 @@ Glosario Tec Sin Lío: Registry 📦
 Es donde se guardan tus imágenes de Docker para usarlas desde cualquier sitio.
 
 💾 Guárdalo
+📤 Mándaselo a ese compi que aún se pelea con Docker
 
-#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #docker #artifactregistry #devops
+#tecsinlio #docker #artifactregistry #devops #aprendeaprogramar

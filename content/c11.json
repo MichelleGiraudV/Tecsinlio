@@ -6,17 +6,13 @@
   "week": 12,
   "status": "pendiente",
   "notes": "⚠️ No pude comprobar en vivo wss://echo.websocket.org (servidor eco público de terceros; la red de la nube no lo alcanza): pruébalo con `npx wscat -c wss://echo.websocket.org` antes de publicar. Revisado: HTTP = petición/respuesta, el servidor no inicia mensajes. WebSocket (RFC 6455) abre con un handshake HTTP (cabecera Upgrade) y el servidor responde `101 Switching Protocols`; luego la conexión es bidireccional y persistente. `npx wscat -c <url>` es la sintaxis real de wscat (paquete npm wscat; -c = connect); wss://echo.websocket.org es un servidor eco público (de terceros: si algún día cae, el comando sigue siendo correcto). Títulos ≤40 y textos ≤90 caracteres. Enlaza con R12 (API REST) y C10 (MCP vs API). Idea de prioridad 1 de topics.md. Slide 06: clave 'WS' (con 'WebSocket' se montaba sobre el texto).",
-  "caption": "¿Cómo llegan los mensajes de un chat al instante? 📞\n\nCon HTTP tú preguntas y el servidor responde: como mandar cartas.\nCon WebSocket abres una llamada y los dos hablan cuando quieran.\n\nIdeal para chats, juegos online y datos en directo.\n\n💾 Guárdalo\n💬 ¿Dónde usarías un WebSocket?",
+  "caption": "¿Cómo llegan los mensajes de un chat al instante? 📞\n\nCon HTTP tú preguntas y el servidor responde: como mandar cartas.\nCon WebSocket abres una llamada y los dos hablan cuando quieran.\n\nIdeal para chats, juegos online y datos en directo.\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que está empezando en backend\n💬 ¿Dónde usarías un WebSocket?",
   "hashtags": [
     "#tecsinlio",
-    "#programacion",
-    "#aprendeaprogramar",
-    "#ingenieriadesoftware",
-    "#tecnologia",
     "#websockets",
     "#http",
     "#backend",
-    "#desarrolloweb"
+    "#aprendeaprogramar"
   ],
   "slides": [
     {

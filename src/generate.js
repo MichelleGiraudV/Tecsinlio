@@ -28,7 +28,7 @@ Reglas:
 - Siempre que aplique, un comando o snippet REAL que funcione si se copia tal cual.
 - Títulos de slide: máximo 6 palabras (máx. 40 caracteres). Textos: máximo 2 líneas (máx. 90 caracteres).
 - El último slide de un carrusel es tipo "close" y termina con una idea de 3 palabras + CTA (guardar, comentar).
-- Caption: hook en la primera línea, 3-5 líneas, 1-3 emojis, CTA final. Hashtags: 8-10, siempre incluye #tecsinlio.
+- Caption: hook en la primera línea, 3-5 líneas, 1-3 emojis, CTA final. Incluye una línea "📤 Mándaselo a ese compi que…". Hashtags: MÁXIMO 5, siempre incluye #tecsinlio, el resto específicos del tema.
 - Tag (etiqueta superior): una palabra en mayúsculas: DOCKER, GIT, CI/CD, CLOUD, GLOSARIO, QUIZ, etc.
 
 Cómo elegir formato:

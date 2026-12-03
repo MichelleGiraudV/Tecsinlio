@@ -148,7 +148,7 @@
       "nombre": "Reel 07 · Commit, rama y merge",
       "publicar": "auto",
       "archivo": "videos/r07-commit-rama-merge.mp4",
-      "caption": "Commit, rama, merge… ¿Git te suena a chino? 🤯\n\nCommit = guardar partida.\nRama = camino paralelo para probar sin miedo.\nMerge = juntar tu rama con la principal.\n\n💾 Guárdalo\n💬 ¿Cuál te costó más entender?\n\n#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #git #github #controldeversiones #desarrolloweb",
+      "caption": "Commit, rama, merge… ¿Git te suena a chino? 🤯\n\nCommit = guardar partida.\nRama = camino paralelo para probar sin miedo.\nMerge = juntar tu rama con la principal.\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que aún le tiene miedo a Git\n💬 ¿Cuál te costó más entender?\n\n#tecsinlio #git #github #controldeversiones #aprendeaprogramar",
       "portada": "portadas/portada-r07.png"
     },
     {
@@ -182,7 +182,7 @@
       "nombre": "Reel 08 · Pull request",
       "publicar": "auto",
       "archivo": "videos/r08-pull-request.mp4",
-      "caption": "¿Haces merge directo a main? 😬\n\nUn pull request es entregar tu trabajo para que lo revisen antes de publicarlo.\nSubes tu rama → abres el PR → revisan y pasan los tests → merge.\n\n💾 Guárdalo\n💬 ¿Cuántos approves pide tu equipo?\n\n#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #git #github #pullrequest #codereview",
+      "caption": "¿Haces merge directo a main? 😬\n\nUn pull request es entregar tu trabajo para que lo revisen antes de publicarlo.\nSubes tu rama → abres el PR → revisan y pasan los tests → merge.\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que aún le tiene miedo a Git\n💬 ¿Cuántos approves pide tu equipo?\n\n#tecsinlio #git #github #pullrequest #codereview",
       "portada": "portadas/portada-r08.png"
     },
     {
@@ -216,7 +216,7 @@
       "nombre": "Reel 09 · GitHub Actions",
       "publicar": "auto",
       "archivo": "videos/r09-github-actions.mp4",
-      "caption": "¿Quién revisa tu código cuando haces push? 🤖\n\nGitHub Actions = un ayudante que vive en tu repo.\n📁 .github/workflows/tests.yml\n⏰ on → cuándo arranca\n🛠️ steps → qué hace\n✅ check verde = todo bien · ❌ cruz roja = algo falla\n\n💾 Guárdalo\n💬 ¿Qué automatizas tú con Actions?\n\n#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #githubactions #github #cicd #devops",
+      "caption": "¿Quién revisa tu código cuando haces push? 🤖\n\nGitHub Actions = un ayudante que vive en tu repo.\n📁 .github/workflows/tests.yml\n⏰ on → cuándo arranca\n🛠️ steps → qué hace\n✅ check verde = todo bien · ❌ cruz roja = algo falla\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que todavía despliega a mano\n💬 ¿Qué automatizas tú con Actions?\n\n#tecsinlio #githubactions #github #cicd #devops",
       "portada": "portadas/portada-r09.png"
     },
     {
@@ -239,7 +239,7 @@
       "nombre": "Reel 10 · Del commit a Cloud Run",
       "publicar": "auto",
       "archivo": "videos/r10-commit-a-cloud-run.mp4",
-      "caption": "Haces commit… ¿y cómo llega tu app a internet? 🚀\n\n1️⃣ GitHub Actions pasa los tests\n2️⃣ Construye la imagen Docker → Artifact Registry\n3️⃣ Cloud Run la despliega y te da una URL\n⚡ 0 visitas = 0 copias encendidas\n\n💾 Guárdalo\n💬 ¿Dónde despliegas tú?\n\n#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #cloudrun #googlecloud #cicd #docker",
+      "caption": "Haces commit… ¿y cómo llega tu app a internet? 🚀\n\n1️⃣ GitHub Actions pasa los tests\n2️⃣ Construye la imagen Docker → Artifact Registry\n3️⃣ Cloud Run la despliega y te da una URL\n⚡ 0 visitas = 0 copias encendidas\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que quiere subir su app a la nube\n💬 ¿Dónde despliegas tú?\n\n#tecsinlio #cloudrun #googlecloud #cicd #docker",
       "portada": "portadas/portada-r10.png"
     },
     {
@@ -273,7 +273,7 @@
       "nombre": "Reel 11 · ¿Qué es serverless?",
       "publicar": "auto",
       "archivo": "videos/r11-serverless.mp4",
-      "caption": "Serverless = sin servidor… ¿seguro? 🤔\n\nSí hay servidores, pero no son tu problema:\n🚕 Como un taxi: lo usas y pagas el viaje\n⚡ Escala solo (de 0 a miles)\n❄️ Ojo con el cold start\n\n💾 Guárdalo\n💬 ¿Usas Lambda, Cloud Run o algo más?\n\n#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #serverless #cloud #cloudrun #aws",
+      "caption": "Serverless = sin servidor… ¿seguro? 🤔\n\nSí hay servidores, pero no son tu problema:\n🚕 Como un taxi: lo usas y pagas el viaje\n⚡ Escala solo (de 0 a miles)\n❄️ Ojo con el cold start\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que quiere subir su app a la nube\n💬 ¿Usas Lambda, Cloud Run o algo más?\n\n#tecsinlio #serverless #cloud #cloudrun #aws",
       "portada": "portadas/portada-r11.png"
     },
     {
@@ -307,7 +307,7 @@
       "nombre": "Reel 12 · ¿Qué es una API REST?",
       "publicar": "auto",
       "archivo": "videos/r12-api-rest.mp4",
-      "caption": "¿Qué es una API REST? 🍽️\n\nAPI = el camarero entre tu app y el servidor.\n📍 Recurso → /usuarios\n🔧 Verbo → GET, POST, PUT, DELETE\n📦 Respuesta → JSON + código (200 ✅ · 404 ❌)\n\n💾 Guárdalo\n💬 ¿Qué API usas más?\n\n#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #api #apirest #backend #desarrolloweb",
+      "caption": "¿Qué es una API REST? 🍽️\n\nAPI = el camarero entre tu app y el servidor.\n📍 Recurso → /usuarios\n🔧 Verbo → GET, POST, PUT, DELETE\n📦 Respuesta → JSON + código (200 ✅ · 404 ❌)\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que está empezando en backend\n💬 ¿Qué API usas más?\n\n#tecsinlio #api #apirest #backend #aprendeaprogramar",
       "portada": "portadas/portada-r12.png"
     },
     {
@@ -362,7 +362,7 @@
       "id": "r05",
       "nombre": "Reel 05 · npm run dev vs npm run build",
       "archivo": "videos/r05-npm-dev-vs-build.mp4",
-      "caption": "¿npm run dev o npm run build? 🤔\n\ndev = cocina de prueba: servidor local y cambios al instante mientras programas.\nbuild = plato empaquetado: código optimizado en una carpeta lista para producción.\n\nAmbos salen de \"scripts\" en tu package.json.\n\n💾 Guárdalo\n💬 ¿Alguna vez subiste el modo dev a producción?\n\n#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #npm #nodejs #javascript #desarrolloweb",
+      "caption": "¿npm run dev o npm run build? 🤔\n\ndev = cocina de prueba: servidor local y cambios al instante mientras programas.\nbuild = plato empaquetado: código optimizado en una carpeta lista para producción.\n\nAmbos salen de \"scripts\" en tu package.json.\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que está empezando con Node\n💬 ¿Alguna vez subiste el modo dev a producción?\n\n#tecsinlio #npm #nodejs #javascript #aprendeaprogramar",
       "portada": "portadas/portada-r05.png",
       "publicar": "auto"
     },
@@ -441,7 +441,7 @@
       "nombre": "Reel 13 · ¿Qué es Kubernetes?",
       "publicar": "auto",
       "archivo": "videos/r13-kubernetes.mp4",
-      "caption": "Docker hace las cajas. ¿Quién las organiza? ⚓\n\nKubernetes = el capitán del puerto:\n📦 Le pides 3 copias y mantiene 3\n🔁 Si una se cae, la levanta solo\n📈 Si hay tráfico, añade más\n\n💾 Guárdalo\n💬 ¿Lo usas en el trabajo o te da miedo todavía?\n\n#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #kubernetes #docker #devops #cloud",
+      "caption": "Docker hace las cajas. ¿Quién las organiza? ⚓\n\nKubernetes = el capitán del puerto:\n📦 Le pides 3 copias y mantiene 3\n🔁 Si una se cae, la levanta solo\n📈 Si hay tráfico, añade más\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que todavía no entiende Kubernetes\n💬 ¿Lo usas en el trabajo o te da miedo todavía?\n\n#tecsinlio #kubernetes #docker #devops #cloud",
       "portada": "portadas/portada-r13.png"
     },
     {
@@ -453,7 +453,7 @@
       "nombre": "Reel 14 · Gemini Notebook (antes NotebookLM)",
       "publicar": "auto",
       "archivo": "videos/r14-gemini-notebook.mp4",
-      "caption": "Una IA que solo responde con TUS documentos 📓\n\nNotebookLM ahora se llama Gemini Notebook:\n📄 Subes PDFs, Docs, webs o YouTube\n🔎 Cada respuesta trae su cita\n🎧 Te hace un pódcast de tus apuntes\n\n💾 Guárdalo\n💬 ¿Para qué lo usarías: estudiar o trabajo?\n\n#tecsinlio #inteligenciaartificial #ia #notebooklm #gemini #google #productividad #aprendeaprogramar #tecnologia",
+      "caption": "Una IA que solo responde con TUS documentos 📓\n\nNotebookLM ahora se llama Gemini Notebook:\n📄 Subes PDFs, Docs, webs o YouTube\n🔎 Cada respuesta trae su cita\n🎧 Te hace un pódcast de tus apuntes\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que usa IA para todo\n💬 ¿Para qué lo usarías: estudiar o trabajo?\n\n#tecsinlio #inteligenciaartificial #ia #notebooklm #gemini",
       "portada": "portadas/portada-r14.png"
     },
     {
@@ -465,7 +465,7 @@
       "nombre": "Reel 15 · Cache en GitHub Actions",
       "publicar": "auto",
       "archivo": "videos/r15-cache-github-actions.mp4",
-      "caption": "Tu pipeline no tiene por qué descargarlo todo cada vez ⚡\n\nLa caché en GitHub Actions es tu despensa:\n🏷️ La etiqueta sale de package-lock.json\n✅ Si no cambia → usa la caché\n⚙️ En Node: cache: 'npm' en setup-node\n\n💾 Guárdalo\n💬 ¿Cuánto tarda tu pipeline ahora mismo?\n\n#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #githubactions #cicd #devops #nodejs",
+      "caption": "Tu pipeline no tiene por qué descargarlo todo cada vez ⚡\n\nLa caché en GitHub Actions es tu despensa:\n🏷️ La etiqueta sale de package-lock.json\n✅ Si no cambia → usa la caché\n⚙️ En Node: cache: 'npm' en setup-node\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que todavía despliega a mano\n💬 ¿Cuánto tarda tu pipeline ahora mismo?\n\n#tecsinlio #githubactions #cicd #devops #nodejs",
       "portada": "portadas/portada-r15.png"
     },
     {
@@ -477,7 +477,7 @@
       "nombre": "Reel 16 · ¿Qué son las AI Skills?",
       "publicar": "auto",
       "archivo": "videos/r16-ai-skills.mp4",
-      "caption": "Enséñale a tu IA cómo trabajas TÚ 📋\n\nUna skill es una receta para tu agente:\n📁 Una carpeta con un SKILL.md\n🔎 Solo la abre cuando toca\n🌍 Estándar abierto, sirve en muchos agentes\n\n💾 Guárdalo\n💬 ¿Qué tarea le enseñarías primero?\n\n#tecsinlio #inteligenciaartificial #ia #aiagents #agentskills #programacion #productividad #aprendeaprogramar #tecnologia",
+      "caption": "Enséñale a tu IA cómo trabajas TÚ 📋\n\nUna skill es una receta para tu agente:\n📁 Una carpeta con un SKILL.md\n🔎 Solo la abre cuando toca\n🌍 Estándar abierto, sirve en muchos agentes\n\n💾 Guárdalo\n📤 Mándaselo a ese compi que usa IA para todo\n💬 ¿Qué tarea le enseñarías primero?\n\n#tecsinlio #inteligenciaartificial #ia #aiagents #agentskills",
       "portada": "portadas/portada-r16.png"
     }
   ],

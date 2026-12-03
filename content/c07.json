@@ -4,18 +4,13 @@
   "format": "carousel",
   "tag": "CLOUD",
   "week": 8,
-  "caption": "El pipeline completo: del push a una URL pública 🚀\n\nDocker + GitHub Actions + Cloud Run, paso a paso.\n\n💬 ¿Quieres el YAML completo? Comenta PIPELINE",
+  "caption": "El pipeline completo: del push a una URL pública 🚀\n\nDocker + GitHub Actions + Cloud Run, paso a paso.\n\n📤 Mándaselo a ese compi que todavía despliega a mano\n💬 ¿Quieres el YAML completo? Comenta PIPELINE",
   "hashtags": [
     "#tecsinlio",
-    "#programacion",
-    "#aprendeaprogramar",
-    "#ingenieriadesoftware",
-    "#tecnologia",
     "#githubactions",
     "#cloudrun",
     "#googlecloud",
-    "#docker",
-    "#cicd"
+    "#docker"
   ],
   "slides": [
     {

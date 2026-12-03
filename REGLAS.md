@@ -7,8 +7,8 @@ Público: gente que empieza a programar o devs junior. Tono cercano, frases cort
 - Un concepto por pieza. Siempre una metáfora sencilla o un ejemplo real.
 - Siempre que aplique, un comando o snippet REAL que funcione si se copia tal cual.
 - Títulos de slide: máximo 6 palabras (máx. 40 caracteres). Textos: máximo 2 líneas (máx. 90 caracteres).
-- Último slide de un carrusel: tipo "close", idea de 3 palabras + CTA (guardar o comentar).
-- Caption: hook en la primera línea, 3-5 líneas, 1-3 emojis, CTA final. Hashtags: 8-10, siempre #tecsinlio.
+- Último slide de un carrusel: tipo "close", idea de 3 palabras + CTA (guardar, enviar a un amigo o comentar).
+- Caption: hook en la primera línea, 3-5 líneas, 1-3 emojis, CTA final. El CTA siempre incluye una línea "📤 Mándaselo a ese compi que…" (los envíos por DM son lo que más alcance da). Hashtags: MÁXIMO 5 (límite de Instagram desde dic 2025): #tecsinlio + 3-4 específicos del tema, sin genéricos.
 - Tag (etiqueta superior): una palabra en mayúsculas: DOCKER, GIT, CI/CD, CLOUD, GLOSARIO, QUIZ…
 - Orden de aprendizaje: Docker → Git → CI/CD → Cloud. Enlaza con lo ya publicado y no repitas temas.
 - Prioriza las ideas de topics.md.
