@@ -3,10 +3,10 @@
 ## Prioridad 1 (van primero)
 - npm run build vs npm run dev — reel — "dev = cocina de prueba, build = plato empaquetado para servir" (hecho: r05)
 - MCP vs API — carrusel — "API = un enchufe; MCP = un enchufe universal para que la IA use herramientas" (hecho: c10)
-- Kubernetes (muy for dummies) — reel — "Docker = un contenedor; Kubernetes = el capitán del puerto que los organiza"
+- Kubernetes (muy for dummies) — reel — "Docker = un contenedor; Kubernetes = el capitán del puerto que los organiza" (hecho: r13)
 - WebSockets — carrusel — "HTTP = mandar cartas; WebSocket = llamada telefónica abierta" (hecho: c11)
 - API vs SDK — estático — "API = el menú; SDK = el kit con utensilios para pedir más fácil" (hecho: e08)
-- NotebookLM — reel — "tu cuaderno con IA que solo responde con TUS documentos"
+- NotebookLM — reel — "tu cuaderno con IA que solo responde con TUS documentos" (hecho: r14)
 
 ## Pendientes
 - Variables de entorno y archivos .env (hecho: c08)

@@ -1,0 +1,6 @@
+Ya sabes meter tu app en un contenedor con Docker. Pero, ¿y si tienes cien? Para eso está Kubernetes.
+Si cada contenedor es una caja en un barco, Kubernetes es el capitán del puerto: decide dónde va cada una.
+Tú le dices lo que quieres, por ejemplo: tres copias de mi app. Y él se encarga de que siempre haya tres.
+Si una copia se cae, la vuelve a levantar solo. Y si llega mucho tráfico, puede añadir más copias.
+Las piezas básicas: el pod, donde vive tu contenedor, y el nodo, la máquina donde corre. Todo junto es el clúster.
+Docker crea las cajas, Kubernetes las organiza. Guárdalo y sígueme para más tec sin lío.

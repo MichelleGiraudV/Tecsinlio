@@ -1,0 +1,6 @@
+¿Y si tu IA solo respondiera con tus documentos? Eso es NotebookLM, que ahora se llama Gemini Notebook.
+Es como un cuaderno con un ayudante que solo ha leído lo que tú le has dado.
+Subes tus fuentes: PDFs, documentos de Google, páginas web o vídeos de YouTube.
+Le preguntas, y cada respuesta trae citas que te llevan al trozo exacto de donde lo sacó.
+Y con un clic te crea un resumen en audio, como un pódcast, para escucharlo de camino al trabajo.
+Tus documentos, tus respuestas. Guárdalo y sígueme para más tec sin lío.

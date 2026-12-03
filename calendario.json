@@ -431,6 +431,30 @@
       "archivo": "out/s06/",
       "caption_archivo": "out/s06/caption.txt",
       "publicar": "manual"
+    },
+    {
+      "fecha": "2027-01-01",
+      "hora": "19:00",
+      "formato": "reel",
+      "estado": "pendiente",
+      "id": "r13",
+      "nombre": "Reel 13 · ¿Qué es Kubernetes?",
+      "publicar": "auto",
+      "archivo": "videos/r13-kubernetes.mp4",
+      "caption": "Docker hace las cajas. ¿Quién las organiza? ⚓\n\nKubernetes = el capitán del puerto:\n📦 Le pides 3 copias y mantiene 3\n🔁 Si una se cae, la levanta solo\n📈 Si hay tráfico, añade más\n\n💾 Guárdalo\n💬 ¿Lo usas en el trabajo o te da miedo todavía?\n\n#tecsinlio #programacion #aprendeaprogramar #ingenieriadesoftware #tecnologia #kubernetes #docker #devops #cloud",
+      "portada": "portadas/portada-r13.png"
+    },
+    {
+      "fecha": "2027-01-05",
+      "hora": "19:00",
+      "formato": "reel",
+      "estado": "pendiente",
+      "id": "r14",
+      "nombre": "Reel 14 · Gemini Notebook (antes NotebookLM)",
+      "publicar": "auto",
+      "archivo": "videos/r14-gemini-notebook.mp4",
+      "caption": "Una IA que solo responde con TUS documentos 📓\n\nNotebookLM ahora se llama Gemini Notebook:\n📄 Subes PDFs, Docs, webs o YouTube\n🔎 Cada respuesta trae su cita\n🎧 Te hace un pódcast de tus apuntes\n\n💾 Guárdalo\n💬 ¿Para qué lo usarías: estudiar o trabajo?\n\n#tecsinlio #inteligenciaartificial #ia #notebooklm #gemini #google #productividad #aprendeaprogramar #tecnologia",
+      "portada": "portadas/portada-r14.png"
     }
   ],
   "publicacion_automatica": "Las piezas con estado 'pendiente' se publican solas a su hora (11:00, 14:00 o 19:00) vía Windsor, leyendo este archivo desde GitHub. Solo se publica lo que esté subido con git push. Las historias se publican a mano (el quiz no se puede añadir automáticamente)."
